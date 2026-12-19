@@ -5740,7 +5740,7 @@
     "location": "ul. Rozbrat",
     "lng": 21.03512386,
     "lat": 52.22335784,
-    "node": "Sródmiescie - Bilon+karta",
+    "node": "Sr��dmiescie - Bilon+karta",
     "structure": "Sródmiescie - Bilon+karta"
   },
   {
@@ -7233,7 +7233,7 @@
   },
   {
     "id": "11100936",
-    "location": "ul. K. I. Gałczyńskiego / Przybosia",
+    "location": "ul. K. I. Gałczy��skiego / Przybosia",
     "lng": 21.02005296,
     "lat": 52.23417578,
     "node": "Sródmiescie - Bilon+karta",
@@ -15269,7 +15269,7 @@
     "lng": 21.02295112,
     "lat": 52.20345643,
     "node": "Mokotów - Karta",
-    "structure": "Mokot��w - Karta"
+    "structure": "Mokotów - Karta"
   },
   {
     "id": "15040144",
@@ -15865,7 +15865,7 @@
   },
   {
     "id": "15040245",
-    "location": "ul. S. Rychli��skiego 188/192",
+    "location": "ul. S. Rychlińskiego 188/192",
     "lng": 21.00696557,
     "lat": 52.21281375,
     "node": "Mokotów - Bilon+karta",
