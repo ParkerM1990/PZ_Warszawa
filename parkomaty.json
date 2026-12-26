@@ -5265,7 +5265,7 @@
   },
   {
     "id": "11100501",
-    "location": "ul. Świętojerska",
+    "location": "ul. ��więtojerska",
     "lng": 21.00155962,
     "lat": 52.24944222,
     "node": "Wola - Karta",
@@ -5980,7 +5980,7 @@
     "location": "al. 3 Maja 2",
     "lng": 21.03576816,
     "lat": 52.23503569,
-    "node": "Sr��dmiescie - Karta",
+    "node": "Sródmiescie - Karta",
     "structure": "Sródmiescie - Karta"
   },
   {
@@ -13273,7 +13273,7 @@
   },
   {
     "id": "17170706",
-    "location": "al. Jana Paw��a II",
+    "location": "al. Jana Pawła II",
     "lng": 20.9949978,
     "lat": 52.23978243,
     "node": "Wola - Karta",
@@ -15268,7 +15268,7 @@
     "location": "ul. Puławska / Różana 1",
     "lng": 21.02295112,
     "lat": 52.20345643,
-    "node": "Mokot��w - Karta",
+    "node": "Mokotów - Karta",
     "structure": "Mokotów - Karta"
   },
   {
