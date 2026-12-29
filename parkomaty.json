@@ -6345,7 +6345,7 @@
   },
   {
     "id": "11100517",
-    "location": "al. Solidarno��ci 68",
+    "location": "al. Solidarności 68",
     "lng": 21.00261807,
     "lat": 52.24514121,
     "node": "Wola - Karta",
@@ -13257,7 +13257,7 @@
   },
   {
     "id": "17170711",
-    "location": "ul. Żelazna 76",
+    "location": "ul. ��elazna 76",
     "lng": 20.98868386,
     "lat": 52.23814532,
     "node": "Wola - Bilon+karta",
@@ -15389,7 +15389,7 @@
     "lng": 21.01925527,
     "lat": 52.20347458,
     "node": "Mokotów - Karta",
-    "structure": "Mokot��w - Karta"
+    "structure": "Mokotów - Karta"
   },
   {
     "id": "15040155",
@@ -16201,7 +16201,7 @@
   },
   {
     "id": "16050220",
-    "location": "ul. Tarczy��ska 22",
+    "location": "ul. Tarczyńska 22",
     "lng": 20.98731189,
     "lat": 52.22172125,
     "node": "Ochota - Bilon+karta",
